@@ -16,11 +16,15 @@ I build secure, multi-tenant backend systems and GenAI features for enterprise p
 
 ## About Me
 
+<img align="right" alt="coding" width="300" src="https://i.giphy.com/L8K62iTDkzGX6.gif"/>
+
 - 🏢 Software Engineer at **LTM**, working on **BlueVerse OPSight**, an enterprise ITSM analytics platform
 - 🔐 I work mostly on the backend: **data pipelines, IAM/SSO, app security and CI/CD**
 - 🤖 I build GenAI features with **Azure OpenAI** and RAG
 - 🚇 After hours I build **Delhi Transit Pulse**, a live map of Delhi's buses
 - 🎯 Currently learning: _Kafka · WebSockets · agent orchestration_
+
+<br clear="right"/>
 
 ---
 
