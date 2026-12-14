@@ -16,7 +16,7 @@ I build secure, multi-tenant backend systems and GenAI features for enterprise p
 
 ## About Me
 
-<img align="right" alt="coding" width="300" src="https://i.giphy.com/L8K62iTDkzGX6.gif"/>
+<img align="right" alt="coding" width="300" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
 
 - 🏢 Software Engineer at **LTM**, working on **BlueVerse OPSight**, an enterprise ITSM analytics platform
 - 🔐 I work mostly on the backend: **data pipelines, IAM/SSO, app security and CI/CD**
